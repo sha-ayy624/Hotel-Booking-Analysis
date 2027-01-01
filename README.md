@@ -75,9 +75,11 @@ As the **Data Detectives** team, we analyzed booking data to uncover patterns, t
 ## Dashboard Preview
 
 **Overview**
+
 <img width="684" height="386" alt="image" src="https://github.com/user-attachments/assets/4ec2ac66-5b61-4b8e-b855-981968894425" />
 
-**Customer Behaviour Analysis
+**Customer Behaviour Analysis**
+
 <img width="688" height="389" alt="image" src="https://github.com/user-attachments/assets/a9854d63-3fd7-40ed-b984-7571cb00f312" />
 
 
